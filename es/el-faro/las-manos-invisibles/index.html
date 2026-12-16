@@ -28,17 +28,86 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "OpinionNewsArticle",
-        "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#article",
-        "headline": "Las manos invisibles",
-        "inLanguage": "es-ES",
-        "datePublished": "2026-05-04",
-        "image": "https://leal.info/assets/images/el-faro/las-manos-invisibles.jpg",
-        "author": { "@id": "https://leal.info/#person" },
-        "isPartOf": { "@id": "https://leal.info/#el-faro" },
-        "publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
-        "mainEntityOfPage": "https://leal.info/es/el-faro/las-manos-invisibles/",
-        "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/05/05/2622237/manos-invisibles.html"
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#webpage",
+                "url": "https://leal.info/es/el-faro/las-manos-invisibles/",
+                "name": "Las manos invisibles",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                    "@id": "https://leal.info/#website"
+                },
+                "primaryImageOfPage": "https://leal.info/assets/images/el-faro/las-manos-invisibles.jpg",
+                "breadcrumb": {
+                    "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#article"
+                }
+            },
+            {
+                "@type": "OpinionNewsArticle",
+                "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#article",
+                "headline": "Las manos invisibles",
+                "description": "El saco llegaba por la mañana. Si una semana faltaba, la mesa de la cocina se quedaba vacía. A veces lo traía el hombre de siempre en una furgoneta;… Columna El Faro de Jose Luis Leal en Es Diari de Menorca.",
+                "inLanguage": "es-ES",
+                "datePublished": "2026-05-04",
+                "image": "https://leal.info/assets/images/el-faro/las-manos-invisibles.jpg",
+                "articleSection": "El Faro",
+                "author": {
+                    "@id": "https://leal.info/#person"
+                },
+                "publisher": {
+                    "@id": "https://www.menorca.info/#organization"
+                },
+                "isPartOf": {
+                    "@id": "https://leal.info/#el-faro"
+                },
+                "mainEntityOfPage": {
+                    "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#webpage"
+                },
+                "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/05/05/2622237/manos-invisibles.html"
+            },
+            {
+                "@type": "Person",
+                "@id": "https://leal.info/#person",
+                "name": "Jose Luis Leal",
+                "url": "https://leal.info/",
+                "jobTitle": "Board Advisor & Investor"
+            },
+            {
+                "@type": "NewsMediaOrganization",
+                "@id": "https://www.menorca.info/#organization",
+                "name": "Es Diari de Menorca",
+                "alternateName": "Menorca Es Diari",
+                "url": "https://www.menorca.info/"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://leal.info/es/el-faro/las-manos-invisibles/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Jose Luis Leal",
+                        "item": "https://leal.info/es/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "El Faro",
+                        "item": "https://leal.info/es/el-faro/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Las manos invisibles",
+                        "item": "https://leal.info/es/el-faro/las-manos-invisibles/"
+                    }
+                ]
+            }
+        ]
     }
     </script>
 

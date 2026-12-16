@@ -28,17 +28,86 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "OpinionNewsArticle",
-        "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#article",
-        "headline": "Patriotismo tecnológico",
-        "inLanguage": "es-ES",
-        "datePublished": "2026-06-29",
-        "image": "https://leal.info/assets/images/el-faro/patriotismo-tecnologico.jpg",
-        "author": { "@id": "https://leal.info/#person" },
-        "isPartOf": { "@id": "https://leal.info/#el-faro" },
-        "publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
-        "mainEntityOfPage": "https://leal.info/es/el-faro/patriotismo-tecnologico/",
-        "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/06/30/2660111/patriotismo-tecnologico.html"
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#webpage",
+                "url": "https://leal.info/es/el-faro/patriotismo-tecnologico/",
+                "name": "Patriotismo tecnológico",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                    "@id": "https://leal.info/#website"
+                },
+                "primaryImageOfPage": "https://leal.info/assets/images/el-faro/patriotismo-tecnologico.jpg",
+                "breadcrumb": {
+                    "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#article"
+                }
+            },
+            {
+                "@type": "OpinionNewsArticle",
+                "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#article",
+                "headline": "Patriotismo tecnológico",
+                "description": "Las naciones siempre han guardado secretos. ¿Sabía usted que hubo un mapa que se custodiaba bajo siete llaves, en Sevilla, para que jamás lo viera un… Columna El Faro de Jose Luis Leal en Es Diari de Menorca.",
+                "inLanguage": "es-ES",
+                "datePublished": "2026-06-29",
+                "image": "https://leal.info/assets/images/el-faro/patriotismo-tecnologico.jpg",
+                "articleSection": "El Faro",
+                "author": {
+                    "@id": "https://leal.info/#person"
+                },
+                "publisher": {
+                    "@id": "https://www.menorca.info/#organization"
+                },
+                "isPartOf": {
+                    "@id": "https://leal.info/#el-faro"
+                },
+                "mainEntityOfPage": {
+                    "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#webpage"
+                },
+                "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/06/30/2660111/patriotismo-tecnologico.html"
+            },
+            {
+                "@type": "Person",
+                "@id": "https://leal.info/#person",
+                "name": "Jose Luis Leal",
+                "url": "https://leal.info/",
+                "jobTitle": "Board Advisor & Investor"
+            },
+            {
+                "@type": "NewsMediaOrganization",
+                "@id": "https://www.menorca.info/#organization",
+                "name": "Es Diari de Menorca",
+                "alternateName": "Menorca Es Diari",
+                "url": "https://www.menorca.info/"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://leal.info/es/el-faro/patriotismo-tecnologico/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Jose Luis Leal",
+                        "item": "https://leal.info/es/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "El Faro",
+                        "item": "https://leal.info/es/el-faro/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Patriotismo tecnológico",
+                        "item": "https://leal.info/es/el-faro/patriotismo-tecnologico/"
+                    }
+                ]
+            }
+        ]
     }
     </script>
 

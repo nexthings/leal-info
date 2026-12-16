@@ -22,20 +22,29 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "@id": "https://leal.info/es/el-faro/",
-        "name": "El Faro",
-        "inLanguage": "es-ES",
-        "author": { "@id": "https://leal.info/#person" },
-        "mainEntity": {
-            "@type": "ItemList",
-            "@id": "https://leal.info/es/el-faro/#lista",
-            "itemListElement": [
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": "https://leal.info/es/el-faro/#webpage",
+                "url": "https://leal.info/es/el-faro/",
+                "name": "El Faro",
+                "description": "Columna quincenal de Jose Luis Leal en Es Diari de Menorca.",
+                "inLanguage": "es-ES",
+                "isPartOf": { "@id": "https://leal.info/#website" },
+                "about": { "@id": "https://leal.info/#person" },
+                "breadcrumb": { "@id": "https://leal.info/es/el-faro/#breadcrumb" },
+                "mainEntity": { "@id": "https://leal.info/es/el-faro/#lista" }
+            },
+            {
+                "@type": "ItemList",
+                "@id": "https://leal.info/es/el-faro/#lista",
+                "name": "El Faro — columnas de Jose Luis Leal en Es Diari de Menorca",
+                "itemListElement": [
 { "@type": "ListItem", "position": 1, "item": {
 "@type": "Article", "headline": "¿Y si Papá Noel fuese cuántico?",
 "datePublished": "2026-12-14",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/papa-noel-fuese-cuantico/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/papa-noel-fuese-cuantico/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/15/2769645/papa-noel-fuese-cuantico.html"
@@ -44,7 +53,7 @@
 "@type": "Article", "headline": "GTA: la gran evasión",
 "datePublished": "2026-11-30",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/gta-gran-evasion/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/gta-gran-evasion/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/01/2760759/gta-gran-evasion.html"
@@ -53,7 +62,7 @@
 "@type": "Article", "headline": "¿Cuánto vale el dinero?",
 "datePublished": "2026-11-02",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/11/03/2741253/cuanto-vale-dinero.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/11/03/2741253/cuanto-vale-dinero.html"
 }},
@@ -61,7 +70,7 @@
 "@type": "Article", "headline": "Los cuentos y las cuentas de la vivienda",
 "datePublished": "2026-10-19",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/10/20/2731919/cuentos-cuentas-vivienda.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/10/20/2731919/cuentos-cuentas-vivienda.html"
 }},
@@ -69,7 +78,7 @@
 "@type": "Article", "headline": "¿De verdad viene el lobo de la IA?",
 "datePublished": "2026-10-05",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/10/06/2722605/verdad-viene-lobo.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/10/06/2722605/verdad-viene-lobo.html"
 }},
@@ -77,7 +86,7 @@
 "@type": "Article", "headline": "Las nuevas rutas marítimas",
 "datePublished": "2026-09-21",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/09/22/2713217/nuevas-rutas-maritimas.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/09/22/2713217/nuevas-rutas-maritimas.html"
 }},
@@ -85,7 +94,7 @@
 "@type": "Article", "headline": "Las nuevas pirámides",
 "datePublished": "2026-09-07",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/09/08/2703477/nuevas-piramides.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/09/08/2703477/nuevas-piramides.html"
 }},
@@ -93,7 +102,7 @@
 "@type": "Article", "headline": "¿De qué está hecha la confianza?",
 "datePublished": "2026-08-24",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/08/25/2694891/esta-hecha-confianza.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/08/25/2694891/esta-hecha-confianza.html"
 }},
@@ -101,7 +110,7 @@
 "@type": "Article", "headline": "El euro con mando a distancia",
 "datePublished": "2026-08-10",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/08/11/2686399/euro-mando-distancia.html",
 "mainEntityOfPage": "https://www.menorca.info/opinion/firmas-del-dia/2026/08/11/2686399/euro-mando-distancia.html"
 }},
@@ -109,7 +118,7 @@
 "@type": "Article", "headline": "Lo que era nuestro",
 "datePublished": "2026-07-26",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/lo-que-era-nuestro/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/lo-que-era-nuestro/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/07/27/2677653/era-nuestro.html"
@@ -118,7 +127,7 @@
 "@type": "Article", "headline": "¿Cuánto te debo?",
 "datePublished": "2026-07-13",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/cuanto-te-debo/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/cuanto-te-debo/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/07/14/2669285/cuanto-debo.html"
@@ -127,7 +136,7 @@
 "@type": "Article", "headline": "Patriotismo tecnológico",
 "datePublished": "2026-06-29",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/patriotismo-tecnologico/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/patriotismo-tecnologico/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/06/30/2660111/patriotismo-tecnologico.html"
@@ -136,7 +145,7 @@
 "@type": "Article", "headline": "SpaceX, la conquista del espacio",
 "datePublished": "2026-06-15",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/spacex-la-conquista-del-espacio/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/spacex-la-conquista-del-espacio/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/06/16/2650657/spacex-conquista-del-espacio.html"
@@ -145,7 +154,7 @@
 "@type": "Article", "headline": "La ley de mínima acción",
 "datePublished": "2026-06-01",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/la-ley-de-minima-accion/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/la-ley-de-minima-accion/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/06/02/2641273/ley-minima-accion.html"
@@ -154,7 +163,7 @@
 "@type": "Article", "headline": "En piloto automático",
 "datePublished": "2026-05-18",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/en-piloto-automatico/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/en-piloto-automatico/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/05/19/2631891/piloto-automatico-1.html"
@@ -163,7 +172,7 @@
 "@type": "Article", "headline": "Las manos invisibles",
 "datePublished": "2026-05-04",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/las-manos-invisibles/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/las-manos-invisibles/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/05/05/2622237/manos-invisibles.html"
@@ -172,7 +181,7 @@
 "@type": "Article", "headline": "¿Y tú de quién eres?",
 "datePublished": "2026-04-20",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/y-tu-de-quien-eres/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/y-tu-de-quien-eres/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/04/21/2612949/quien-eres-3.html"
@@ -181,13 +190,22 @@
 "@type": "Article", "headline": "Navegando hacia lo que viene",
 "datePublished": "2026-04-06",
 "author": { "@id": "https://leal.info/#person" },
-"publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
+"publisher": { "@type": "NewsMediaOrganization", "@id": "https://www.menorca.info/#organization", "name": "Es Diari de Menorca" },
 "url": "https://leal.info/es/el-faro/navegando-hacia-lo-que-viene/",
 "mainEntityOfPage": "https://leal.info/es/el-faro/navegando-hacia-lo-que-viene/",
 "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/04/07/2603755/navegando-hacia-viene.html"
 }}
 ]
-        }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://leal.info/es/el-faro/#breadcrumb",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Jose Luis Leal", "item": "https://leal.info/es/" },
+                    { "@type": "ListItem", "position": 2, "name": "El Faro", "item": "https://leal.info/es/el-faro/" }
+                ]
+            }
+        ]
     }
     </script>
 

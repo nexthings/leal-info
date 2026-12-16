@@ -28,17 +28,92 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "OpinionNewsArticle",
-        "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#article",
-        "headline": "GTA: la gran evasión",
-        "inLanguage": "es-ES",
-        "datePublished": "2026-11-30",
-        "image": "https://leal.info/assets/images/el-faro/gta-gran-evasion.jpg",
-        "author": { "@id": "https://leal.info/#person" },
-        "isPartOf": { "@id": "https://leal.info/#el-faro" },
-        "publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
-        "mainEntityOfPage": "https://leal.info/es/el-faro/gta-gran-evasion/",
-        "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/01/2760759/gta-gran-evasion.html"
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#webpage",
+                "url": "https://leal.info/es/el-faro/gta-gran-evasion/",
+                "name": "GTA: la gran evasión",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                    "@id": "https://leal.info/#website"
+                },
+                "primaryImageOfPage": "https://leal.info/assets/images/el-faro/gta-gran-evasion.jpg",
+                "breadcrumb": {
+                    "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#article"
+                }
+            },
+            {
+                "@type": "OpinionNewsArticle",
+                "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#article",
+                "headline": "GTA: la gran evasión",
+                "description": "Existe una ciudad donde cualquiera puede comprarse un yate con helipuerto. No la busque en el mapa: está dentro de un videojuego. Columna El Faro de Jose Luis Leal en Es Diari de Menorca.",
+                "inLanguage": "es-ES",
+                "datePublished": "2026-11-30",
+                "image": "https://leal.info/assets/images/el-faro/gta-gran-evasion.jpg",
+                "articleSection": "El Faro",
+                "author": {
+                    "@id": "https://leal.info/#person"
+                },
+                "publisher": {
+                    "@id": "https://www.menorca.info/#organization"
+                },
+                "isPartOf": {
+                    "@id": "https://leal.info/#el-faro"
+                },
+                "mainEntityOfPage": {
+                    "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#webpage"
+                },
+                "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/01/2760759/gta-gran-evasion.html",
+                "associatedMedia": {
+                    "@type": "MediaObject",
+                    "encodingFormat": "application/pdf",
+                    "contentUrl": "https://leal.info/assets/el-faro/gta-gran-evasion-es-diari-2026-11-30.pdf",
+                    "name": "«GTA: la gran evasión» en Es Diari de Menorca (2026-11-30)"
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://leal.info/#person",
+                "name": "Jose Luis Leal",
+                "url": "https://leal.info/",
+                "jobTitle": "Board Advisor & Investor"
+            },
+            {
+                "@type": "NewsMediaOrganization",
+                "@id": "https://www.menorca.info/#organization",
+                "name": "Es Diari de Menorca",
+                "alternateName": "Menorca Es Diari",
+                "url": "https://www.menorca.info/"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://leal.info/es/el-faro/gta-gran-evasion/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Jose Luis Leal",
+                        "item": "https://leal.info/es/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "El Faro",
+                        "item": "https://leal.info/es/el-faro/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "GTA: la gran evasión",
+                        "item": "https://leal.info/es/el-faro/gta-gran-evasion/"
+                    }
+                ]
+            }
+        ]
     }
     </script>
 

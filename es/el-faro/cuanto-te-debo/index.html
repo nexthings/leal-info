@@ -28,17 +28,86 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "OpinionNewsArticle",
-        "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#article",
-        "headline": "¿Cuánto te debo?",
-        "inLanguage": "es-ES",
-        "datePublished": "2026-07-13",
-        "image": "https://leal.info/assets/images/el-faro/cuanto-te-debo.jpg",
-        "author": { "@id": "https://leal.info/#person" },
-        "isPartOf": { "@id": "https://leal.info/#el-faro" },
-        "publisher": { "@type": "NewsMediaOrganization", "name": "Es Diari de Menorca" },
-        "mainEntityOfPage": "https://leal.info/es/el-faro/cuanto-te-debo/",
-        "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/07/14/2669285/cuanto-debo.html"
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#webpage",
+                "url": "https://leal.info/es/el-faro/cuanto-te-debo/",
+                "name": "¿Cuánto te debo?",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                    "@id": "https://leal.info/#website"
+                },
+                "primaryImageOfPage": "https://leal.info/assets/images/el-faro/cuanto-te-debo.jpg",
+                "breadcrumb": {
+                    "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#article"
+                }
+            },
+            {
+                "@type": "OpinionNewsArticle",
+                "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#article",
+                "headline": "¿Cuánto te debo?",
+                "description": "¿Sabía usted que antes de escribir «te quiero» se escribió «me debes»? Columna El Faro de Jose Luis Leal en Es Diari de Menorca.",
+                "inLanguage": "es-ES",
+                "datePublished": "2026-07-13",
+                "image": "https://leal.info/assets/images/el-faro/cuanto-te-debo.jpg",
+                "articleSection": "El Faro",
+                "author": {
+                    "@id": "https://leal.info/#person"
+                },
+                "publisher": {
+                    "@id": "https://www.menorca.info/#organization"
+                },
+                "isPartOf": {
+                    "@id": "https://leal.info/#el-faro"
+                },
+                "mainEntityOfPage": {
+                    "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#webpage"
+                },
+                "sameAs": "https://www.menorca.info/opinion/firmas-del-dia/2026/07/14/2669285/cuanto-debo.html"
+            },
+            {
+                "@type": "Person",
+                "@id": "https://leal.info/#person",
+                "name": "Jose Luis Leal",
+                "url": "https://leal.info/",
+                "jobTitle": "Board Advisor & Investor"
+            },
+            {
+                "@type": "NewsMediaOrganization",
+                "@id": "https://www.menorca.info/#organization",
+                "name": "Es Diari de Menorca",
+                "alternateName": "Menorca Es Diari",
+                "url": "https://www.menorca.info/"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://leal.info/es/el-faro/cuanto-te-debo/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Jose Luis Leal",
+                        "item": "https://leal.info/es/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "El Faro",
+                        "item": "https://leal.info/es/el-faro/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "¿Cuánto te debo?",
+                        "item": "https://leal.info/es/el-faro/cuanto-te-debo/"
+                    }
+                ]
+            }
+        ]
     }
     </script>
 
