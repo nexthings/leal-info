@@ -1291,3 +1291,4 @@ a:focus-visible, button:focus-visible {
 }
 .faro-article-papel { max-width: 680px; margin: 56px auto 0; }
 .faro-article-papel img { width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 24px; }
+.faro-article-body .faro-article-sep { text-align: center; color: var(--gold); letter-spacing: 0.4em; margin: 1.6em 0; }
