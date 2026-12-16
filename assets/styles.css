@@ -1289,3 +1289,5 @@ a:focus-visible, button:focus-visible {
     .nav-links li.nav-faro { display: block; }
     .nav-links li.nav-faro a { font-size: 13px; padding: 10px 4px; }
 }
+.faro-article-papel { max-width: 680px; margin: 56px auto 0; }
+.faro-article-papel img { width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 24px; }
