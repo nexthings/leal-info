@@ -1251,3 +1251,41 @@ a:focus-visible, button:focus-visible {
     white-space: nowrap;
     font-variant-numeric: tabular-nums;
 }
+
+/* ============================================================
+   El Faro — página de artículo
+   ============================================================ */
+.faro-article { padding: 72px 80px; }
+.faro-article-head, .faro-article-body, .faro-article-foot { max-width: 680px; margin: 0 auto; }
+.faro-article-title {
+    font-family: var(--font-display);
+    font-size: 48px; font-weight: 500; line-height: 1.1;
+    letter-spacing: -0.015em; color: var(--navy); margin-bottom: 16px;
+}
+.faro-article-meta { font-size: 14px; color: var(--muted); margin-bottom: 40px; }
+.faro-article-figure { margin: 0 auto 48px; max-width: 900px; }
+.faro-article-figure img { width: 100%; height: auto; border-radius: 8px; }
+.faro-article-body p {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 20px; line-height: 1.7; color: var(--ink); margin-bottom: 1.1em;
+}
+.faro-article-quote {
+    font-family: var(--font-italic); font-style: italic;
+    font-size: 30px; line-height: 1.3; color: var(--navy);
+    border-left: 3px solid var(--gold); padding-left: 24px; margin: 40px 0;
+}
+.faro-article-foot { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+.faro-article-foot p { font-size: 15px; color: var(--muted); margin-bottom: 24px; }
+@media (max-width: 899px) {
+    .faro-article { padding: 48px 24px; }
+    .faro-article-title { font-size: 34px; }
+    .faro-article-body p { font-size: 18px; }
+    .faro-article-quote { font-size: 24px; }
+}
+/* En móvil, de los enlaces del menú solo se ve «El Faro» */
+@media (max-width: 899px) {
+    .nav-links { display: flex; gap: 0; }
+    .nav-links li { display: none; }
+    .nav-links li.nav-faro { display: block; }
+    .nav-links li.nav-faro a { font-size: 13px; padding: 10px 4px; }
+}
