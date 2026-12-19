@@ -31,7 +31,7 @@
                 "description": "Columna quincenal de Jose Luis Leal en Es Diari de Menorca.",
                 "inLanguage": "es-ES",
                 "isPartOf": { "@id": "https://leal.info/#website" },
-                "about": { "@id": "https://leal.info/#person" },
+                "about": [ { "@id": "https://leal.info/es/el-faro/#columna" }, { "@id": "https://leal.info/#person" } ],
                 "breadcrumb": { "@id": "https://leal.info/es/el-faro/#breadcrumb" },
                 "mainEntity": { "@id": "https://leal.info/es/el-faro/#lista" }
             },
@@ -198,6 +198,20 @@
 ]
             },
             {
+                "@type": "CreativeWorkSeries",
+                "@id": "https://leal.info/es/el-faro/#columna",
+                "name": "El Faro",
+                "description": "Columna quincenal de opinión de Jose Luis Leal en Es Diari de Menorca.",
+                "genre": "Columna de opinión",
+                "inLanguage": "es-ES",
+                "startDate": "2026-04-06",
+                "url": "https://leal.info/es/el-faro/",
+                "author": { "@id": "https://leal.info/#person" },
+                "publisher": { "@id": "https://www.menorca.info/#organization" },
+                "hasPart": { "@id": "https://leal.info/#el-faro" },
+                "sameAs": [ "https://www.instagram.com/elfaromenorca/" ]
+            },
+            {
                 "@type": "BreadcrumbList",
                 "@id": "https://leal.info/es/el-faro/#breadcrumb",
                 "itemListElement": [
@@ -239,6 +253,13 @@
                 <h1 class="rect-title">El Faro</h1>
                 <p class="rect-subtitle">Columna quincenal · Es Diari de Menorca</p>
                 <p class="rect-body">Cómo la tecnología y el cambio exponencial están redefiniendo la vida cotidiana. Sale en papel un lunes de cada dos.</p>
+                <div class="social-links faro-social" aria-label="El Faro en redes">
+                    <a href="https://www.instagram.com/elfaromenorca/" target="_blank" rel="noopener" aria-label="Instagram de El Faro: @elfaromenorca">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/elfaromenorca/" target="_blank" rel="noopener" class="faro-social-text">@elfaromenorca</a>
+                    <a href="https://www.menorca.info/autor/jose-luis-leal.html" target="_blank" rel="noopener" class="faro-social-text">Página de autor en Es Diari</a>
+                </div>
                 <ul class="faro-list">
                     <li><a href="/es/el-faro/papa-noel-fuese-cuantico/">¿Y si Papá Noel fuese cuántico?</a><span class="faro-date">14.12.26</span></li>
                     <li><a href="/es/el-faro/gta-gran-evasion/">GTA: la gran evasión</a><span class="faro-date">30.11.26</span></li>

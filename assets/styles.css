@@ -1294,3 +1294,31 @@ a:focus-visible, button:focus-visible {
 .faro-article-body .faro-article-sep { text-align: center; color: var(--gold); letter-spacing: 0.4em; margin: 1.6em 0; }
 /* El brillo dorado del hero (::before) se salía por la derecha entre 900 y 1200 px y daba scroll horizontal */
 html, body { overflow-x: clip; }
+
+/* El Faro: redes de la columna */
+.faro-social {
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 18px 0 22px;
+}
+.social-links a.faro-social-text {
+    width: auto;
+    height: auto;
+    border: none;
+    border-radius: 0;
+    font-size: 0.92rem;
+    letter-spacing: 0.02em;
+    color: var(--cream);
+    opacity: 0.9;
+}
+.social-links a.faro-social-text:hover {
+    background: none;
+    color: var(--cream);
+    transform: none;
+    text-decoration: underline;
+}
+@media (max-width: 899px) {
+    .faro-social { justify-content: center; }
+}
