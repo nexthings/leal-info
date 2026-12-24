@@ -47,9 +47,47 @@
   </url>
   <!-- Los artículos de El Faro no van aquí a propósito: son copias y su dirección canónica es la del Diari -->
   <url>
+    <loc>https://leal.info/el-faro/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leal.info/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leal.info/es/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leal.info/fr/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://leal.info/ca/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leal.info/el-faro/"/>
+  </url>
+  <url>
     <loc>https://leal.info/es/el-faro/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leal.info/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leal.info/es/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leal.info/fr/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://leal.info/ca/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leal.info/el-faro/"/>
+  </url>
+  <url>
+    <loc>https://leal.info/fr/el-faro/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leal.info/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leal.info/es/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leal.info/fr/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://leal.info/ca/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leal.info/el-faro/"/>
+  </url>
+  <url>
+    <loc>https://leal.info/ca/el-faro/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leal.info/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leal.info/es/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leal.info/fr/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://leal.info/ca/el-faro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leal.info/el-faro/"/>
   </url>
 </urlset>
