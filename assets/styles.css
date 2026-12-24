@@ -1337,3 +1337,17 @@ html, body { overflow-x: clip; }
     .nav-links a { font-size: 13px; letter-spacing: 0.08em; white-space: nowrap; }
     .nav-lang { flex-shrink: 0; }
 }
+
+/* El Faro: enlace a la página original, arriba de cada artículo */
+.faro-original {
+    display: inline-flex; align-items: center; gap: 14px;
+    margin: 0 0 40px; padding: 6px 22px 6px 6px;
+    background: #0F75A5; color: #fff; border-radius: 12px;
+    font-size: 15px; font-weight: 500; line-height: 1.35;
+    transition: background 0.3s ease;
+}
+.faro-original:hover, .faro-original:focus-visible { background: #0B5C83; color: #fff; }
+.faro-original img { width: 48px; height: 48px; border-radius: 8px; flex: none; }
+.faro-original .arrow { font-size: 18px; }
+.faro-article-head .faro-article-meta:has(+ .faro-original) { margin-bottom: 20px; }
+.faro-article-papel { scroll-margin-top: 24px; }
