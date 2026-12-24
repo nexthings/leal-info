@@ -140,6 +140,7 @@
 
     <link rel="preload" href="/assets/fonts/playfair-display-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/styles.css">
+    <script defer src="/assets/menu.js"></script>
 
     <!-- Cloudflare Web Analytics -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "393b05ad8e18427f8dd7666361b34778"}'></script>
@@ -157,14 +158,16 @@
                 <li class="nav-faro"><a href="/es/el-faro/">El Faro</a></li>
                 <li><a href="/es/#contact">Contacto</a></li>
             </ul>
-            <div class="nav-lang" aria-label="Idioma">
-                <a href="/el-faro/las-nuevas-rutas-maritimas/" hreflang="en">EN</a>
-                <span class="sep">·</span>
-                <a href="/es/el-faro/las-nuevas-rutas-maritimas/" aria-current="page" hreflang="es">ES</a>
-                <span class="sep">·</span>
-                <a href="/fr/el-faro/las-nuevas-rutas-maritimas/" hreflang="fr">FR</a>
-                <span class="sep">·</span>
-                <a href="/ca/el-faro/las-nuevas-rutas-maritimas/" hreflang="ca">CA</a>
+            <div class="nav-lang">
+                <details>
+                    <summary aria-label="Idioma: Castellano">Castellano</summary>
+                    <ul>
+                        <li><a href="/ca/el-faro/las-nuevas-rutas-maritimas/" lang="ca" hreflang="ca">Català</a></li>
+                        <li><a href="/es/el-faro/las-nuevas-rutas-maritimas/" lang="es" hreflang="es" aria-current="page">Castellano</a></li>
+                        <li><a href="/el-faro/las-nuevas-rutas-maritimas/" lang="en" hreflang="en">English</a></li>
+                        <li><a href="/fr/el-faro/las-nuevas-rutas-maritimas/" lang="fr" hreflang="fr">Français</a></li>
+                    </ul>
+                </details>
             </div>
         </nav>
 

@@ -140,6 +140,7 @@
 
     <link rel="preload" href="/assets/fonts/playfair-display-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/styles.css">
+    <script defer src="/assets/menu.js"></script>
 
     <!-- Cloudflare Web Analytics -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "393b05ad8e18427f8dd7666361b34778"}'></script>
@@ -157,14 +158,16 @@
                 <li class="nav-faro"><a href="/el-faro/">El Faro</a></li>
                 <li><a href="/#contact">Contact</a></li>
             </ul>
-            <div class="nav-lang" aria-label="Language">
-                <a href="/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" aria-current="page" hreflang="en">EN</a>
-                <span class="sep">·</span>
-                <a href="/es/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" hreflang="es">ES</a>
-                <span class="sep">·</span>
-                <a href="/fr/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" hreflang="fr">FR</a>
-                <span class="sep">·</span>
-                <a href="/ca/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" hreflang="ca">CA</a>
+            <div class="nav-lang">
+                <details>
+                    <summary aria-label="Language: English">English</summary>
+                    <ul>
+                        <li><a href="/ca/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" lang="ca" hreflang="ca">Català</a></li>
+                        <li><a href="/es/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" lang="es" hreflang="es">Castellano</a></li>
+                        <li><a href="/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" lang="en" hreflang="en" aria-current="page">English</a></li>
+                        <li><a href="/fr/el-faro/los-cuentos-y-las-cuentas-de-la-vivienda/" lang="fr" hreflang="fr">Français</a></li>
+                    </ul>
+                </details>
             </div>
         </nav>
 

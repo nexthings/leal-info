@@ -289,6 +289,7 @@
 
     <!-- Styles (includes self-hosted fonts) -->
     <link rel="stylesheet" href="/assets/styles.css">
+    <script defer src="/assets/menu.js"></script>
 
     <!-- Cloudflare Web Analytics -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "393b05ad8e18427f8dd7666361b34778"}'></script>
@@ -306,14 +307,16 @@
                 <li class="nav-faro"><a href="/el-faro/">El Faro</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="nav-lang" aria-label="Language">
-                <a href="/" aria-current="page" hreflang="en">EN</a>
-                <span class="sep">·</span>
-                <a href="/es/" hreflang="es">ES</a>
-                <span class="sep">·</span>
-                <a href="/fr/" hreflang="fr">FR</a>
-                <span class="sep">·</span>
-                <a href="/ca/" hreflang="ca">CA</a>
+            <div class="nav-lang">
+                <details>
+                    <summary aria-label="Language: English">English</summary>
+                    <ul>
+                        <li><a href="/ca/" lang="ca" hreflang="ca">Català</a></li>
+                        <li><a href="/es/" lang="es" hreflang="es">Castellano</a></li>
+                        <li><a href="/" lang="en" hreflang="en" aria-current="page">English</a></li>
+                        <li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li>
+                    </ul>
+                </details>
             </div>
         </nav>
 
@@ -384,7 +387,7 @@
             <div class="faro-text">
                 <span class="rect-label">Column</span>
                 <h2 class="rect-title">El Faro</h2>
-                <p class="rect-subtitle">Biweekly column · Es Diari de Menorca</p>
+                <p class="rect-subtitle">Biweekly column</p>
                 <p class="rect-body">Biweekly column in Es Diari de Menorca on how technology and exponential change are reshaping everyday life.</p>
                 <ul class="faro-list">
                     <li><a href="/el-faro/papa-noel-fuese-cuantico/">¿Y si Papá Noel fuese cuántico?</a><span class="faro-date">14.12.26</span></li>

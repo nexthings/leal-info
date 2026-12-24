@@ -134,6 +134,7 @@
 
     <link rel="preload" href="/assets/fonts/playfair-display-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/styles.css">
+    <script defer src="/assets/menu.js"></script>
 
     <!-- Cloudflare Web Analytics -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "393b05ad8e18427f8dd7666361b34778"}'></script>
@@ -151,14 +152,16 @@
                 <li class="nav-faro"><a href="/ca/el-faro/">El Faro</a></li>
                 <li><a href="/ca/#contact">Contacte</a></li>
             </ul>
-            <div class="nav-lang" aria-label="Idioma">
-                <a href="/el-faro/las-manos-invisibles/" hreflang="en">EN</a>
-                <span class="sep">·</span>
-                <a href="/es/el-faro/las-manos-invisibles/" hreflang="es">ES</a>
-                <span class="sep">·</span>
-                <a href="/fr/el-faro/las-manos-invisibles/" hreflang="fr">FR</a>
-                <span class="sep">·</span>
-                <a href="/ca/el-faro/las-manos-invisibles/" aria-current="page" hreflang="ca">CA</a>
+            <div class="nav-lang">
+                <details>
+                    <summary aria-label="Idioma: Català">Català</summary>
+                    <ul>
+                        <li><a href="/ca/el-faro/las-manos-invisibles/" lang="ca" hreflang="ca" aria-current="page">Català</a></li>
+                        <li><a href="/es/el-faro/las-manos-invisibles/" lang="es" hreflang="es">Castellano</a></li>
+                        <li><a href="/el-faro/las-manos-invisibles/" lang="en" hreflang="en">English</a></li>
+                        <li><a href="/fr/el-faro/las-manos-invisibles/" lang="fr" hreflang="fr">Français</a></li>
+                    </ul>
+                </details>
             </div>
         </nav>
 
