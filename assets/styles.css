@@ -1351,3 +1351,6 @@ html, body { overflow-x: clip; }
 .faro-original .arrow { font-size: 18px; }
 .faro-article-head .faro-article-meta:has(+ .faro-original) { margin-bottom: 20px; }
 .faro-article-papel { scroll-margin-top: 24px; }
+.faro-autor { margin-top: 22px; font-size: 15px; }
+.faro-autor a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.faro-article-foot p a { color: #0F75A5; text-decoration: underline; text-underline-offset: 3px; }
