@@ -1322,3 +1322,18 @@ html, body { overflow-x: clip; }
 @media (max-width: 899px) {
     .faro-social { justify-content: center; }
 }
+
+/* Cuatro idiomas en el móvil: el nombre, en una sola línea; los idiomas, debajo */
+@media (max-width: 599px) {
+    .nav { flex-wrap: wrap; row-gap: 4px; }
+    .nav-brand { white-space: nowrap; }
+    .nav-links li.nav-faro a { white-space: nowrap; }
+    .nav-lang { width: 100%; justify-content: flex-end; }
+}
+@media (min-width: 900px) and (max-width: 1199px) {
+    .nav { gap: 20px; }
+    .nav-brand { font-size: 30px; white-space: nowrap; }
+    .nav-links { gap: 22px; }
+    .nav-links a { font-size: 13px; letter-spacing: 0.08em; white-space: nowrap; }
+    .nav-lang { flex-shrink: 0; }
+}
